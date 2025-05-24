@@ -1,6 +1,5 @@
 # Data
 data/cache/
-data/dataset/
 data/original_dataset/
 data/database/*
 !data/database/preprocess_index.py
