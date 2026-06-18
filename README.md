@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Long-form Hallucination Detection with Self-elicitation
 
 ACL Findings 2025
@@ -59,3 +60,6 @@ Note:
 `cls_cache`: cache folder for classification of sentences as check-worthy
 `context_cache`: de-contextualization for sentences
 `knowledge_cache`: extract statements from sentences
+=======
+# SelfElicitNew
+>>>>>>> f4e53df51967848fa47bacd3658fa7329fd9a21f
